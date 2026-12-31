@@ -28,3 +28,8 @@
   const logo = splash.querySelector('img');
   if (logo.complete) ready(); else logo.onload = logo.onerror = ready;
 })();
+
+/* حالت آفلاین */
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(e => console.warn('offline mode unavailable', e));
+}

@@ -1,4 +1,5 @@
 /* هویت بصری باغ ضرب — رنگ‌ها برگرفته از لوگو */
+@font-face{font-family:Vazirmatn;src:url(public/fonts/vazirmatn.woff2) format('woff2');font-weight:100 900;font-display:swap}
 :root{--brand:#2e7d32;--on:#fff;--ink:#3b2412;--bg:#dff3ff;--line:#d9b98a;--sun:#ffc927;--sunink:#3b2412;--sky:#8fd3ff;--meadow:#c9ee9f;--wood:#8a5024}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--brand:#94d96b;--on:#0e2408;--ink:#fdf3e1;--bg:#102a33;--line:#7a5a38;--sky:#0f2b4a;--meadow:#173d1f}}
 :root[data-theme=dark]{--brand:#94d96b;--on:#0e2408;--ink:#fdf3e1;--bg:#102a33;--line:#7a5a38;--sky:#0f2b4a;--meadow:#173d1f}
