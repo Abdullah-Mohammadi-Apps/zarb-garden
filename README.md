@@ -1,2 +1,12 @@
-# zarb-garden
-باغ ضرب؛ بازی آموزشی جدول ضرب برای کودکان، با تمرین هوشمند، بازی‌های متنوع و گزارش پیشرفت برای والدین 🌻 A colorful Persian (RTL) times-table game for kids, with smart repetition, mini-games and parent progress reports 🌻
+باغ ضرب 🌻
+ بازی آموزشی جدول ضرب برای کودکان، با تمرین هوشمند، بازی‌های متنوع و گزارش پیشرفت برای والدین 🌻 
+ zarb-garden
+ A colorful Persian (RTL) times-table game for kids, with smart repetition, mini-games and parent progress reports 🌻
+
+بازی آموزشی جدول ضرب برای کودکان.
+
+- مسیر مرحله‌ای و تمرین هوشمند
+- کارت حافظه، شکار ستاره و رکورد زمان‌دار
+- نقشه‌ی پیشرفت و گزارش والدین
+
+پیشرفت کودک فقط در مرورگر همان دستگاه ذخیره می‌شود.
