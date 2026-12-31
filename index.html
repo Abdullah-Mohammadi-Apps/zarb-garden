@@ -78,8 +78,20 @@ nav button{padding:8px 2px!important;font-size:.82rem}
 input:not([type=checkbox]),select{font:inherit;padding:6px 10px;border-radius:10px;max-width:100%}
 @media print{body.pc #vmap{display:none!important}body.pc #vfriend{display:block!important}body.pc #vfriend>:not(#cert),body.pc header{display:none!important}}
 </style>
+<link rel="stylesheet" href="scene.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2e7d32">
+<link rel="icon" type="image/png" href="public/images/brand/favicon-48.png">
+<link rel="apple-touch-icon" href="public/images/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="brand.css">
 </head>
 <body>
+<div id="splash" role="dialog" aria-modal="true" aria-label="خوش آمدید">
+<img src="public/images/brand/logo-720.webp" width="720" height="720" alt="باغ ضرب">
+<p>به باغ ضرب خوش آمدی! 🌻</p>
+<button type="button" id="enter" hidden>شروع کنیم</button>
+<span class="load" aria-hidden="true"></span>
+</div>
 <main>
 <header><h1>🌻 باغ ضرب</h1><button id="mute" aria-label="صدا">🔊</button></header>
 <nav>
@@ -294,5 +306,7 @@ $('read').onclick=()=>{const u=new SpeechSynthesisUtterance($('story').textConte
 kids();
 view('garden');
 </script>
+<script src="scene.js"></script>
+<script src="brand.js"></script>
 </body>
 </html>

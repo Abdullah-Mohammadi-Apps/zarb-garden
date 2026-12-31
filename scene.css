@@ -1,0 +1,20 @@
+/* باغ ضرب — قلعه‌ی رویایی (فقط ظاهر) */
+.bz-hero{display:block;width:100%;height:auto;margin:10px 0 0;border-radius:28px;box-shadow:0 0 0 3px #ffffffb3,0 18px 40px #3b2a6b55,0 0 50px #ffb3d166}
+/* قلعه فقط در صفحه‌ی باغ دیده می‌شود تا حواس کودک هنگام تمرین پرت نشود */
+main:has(#vgarden[hidden]) .bz-hero{display:none}
+.bz-logo{width:1.2em;height:1.2em;vertical-align:-.22em;margin-inline-end:.25em}
+.bz-float{animation:bz-float 6s ease-in-out infinite alternate}
+.bz-tw{animation:bz-tw 2.4s ease-in-out infinite alternate}
+.bz-cl{animation:bz-cl 12s ease-in-out infinite alternate}
+.bz-wing{transform-box:fill-box;transform-origin:center;animation:bz-wing .4s ease-in-out infinite alternate}
+.spark{color:#ffc23d}
+@keyframes bz-float{to{translate:0 -7px}}
+@keyframes bz-tw{to{opacity:.2}}
+@keyframes bz-cl{to{translate:22px 0}}
+@keyframes bz-wing{to{transform:scaleX(.35)}}
+@media(prefers-reduced-motion:reduce){.bz-hero *{animation:none!important}}
+.bz-bed{display:block;width:100%;height:auto;margin-top:14px;overflow:visible}
+.bz-sway{animation:bz-sway 3.5s ease-in-out infinite alternate}
+@keyframes bz-sway{from{rotate:-3deg}to{rotate:3deg}}
+@media(prefers-reduced-motion:reduce){.bz-bed *{animation:none!important}}
+@media print{.bz-hero,.bz-bed{display:none}}
