@@ -1,7 +1,7 @@
 /* باغ ضرب — حالت آفلاین. با تغییر فهرست فایل‌ها، عدد VERSION را بالا ببرید. */
-const VERSION = 'bagh-v2';
+const VERSION = 'bagh-v3';
 const B = 'public/images/brand/';
-const FILES = ['./', 'index.html', 'brand.css', 'brand.js', 'scene.css', 'scene.js', 'extras.css', 'extras.js', 'manifest.webmanifest',
+const FILES = ['./', 'index.html', 'brand.css', 'brand.js', 'scene.css', 'scene.js', 'extras.css', 'extras.js', 'lesson.css', 'lesson.js', 'manifest.webmanifest',
   'public/fonts/vazirmatn.woff2',
   ...['logo-720.webp', 'mark-96.png', 'favicon-48.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'maskable-512.png'].map(f => B + f)];
 
